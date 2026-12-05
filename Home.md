@@ -1,6 +1,5 @@
 # Curator
 
-<img alt="Curator screenshot" src="https://github.com/user-attachments/assets/c407fc72-de25-4e5c-8a36-16922e34957d" />
 <img alt="Curator screenshot" src="https://github.com/user-attachments/assets/6912f40a-7ac4-4834-b5b0-d43a9d2b53ca" />
 <img alt="Curator screenshot" src="https://github.com/user-attachments/assets/f96319d1-5574-4df4-91c5-7e660b4cff95" />
 
